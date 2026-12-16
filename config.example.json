@@ -1,0 +1,1 @@
+{"secrets":{"EXAMPLE_API_KEY":"EXAMPLE_API_KEY","EXAMPLE_STORAGE_ACCESS_KEY":"STORAGE_ACCESS_KEY_ID","EXAMPLE_STORAGE_SECRET_KEY":"STORAGE_SECRET_ACCESS_KEY"},"source_command":["your-secret-manager-cli","export","--format","json"]}
